@@ -1,6 +1,7 @@
 # Smart-Switch LLM Gateway - Setup Guide
 
-## ✅ Project Complete!
+<img width="1877" height="835" alt="image" src="https://github.com/user-attachments/assets/5e6c1a55-f05d-4256-9092-8336ffeba074" />
+
 
 All 5 phases have been successfully implemented:
 - ✅ Phase 1: FastAPI app with health endpoint
