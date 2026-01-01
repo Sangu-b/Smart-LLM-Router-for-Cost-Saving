@@ -147,11 +147,4 @@ DATABASE_URL=postgresql://user:pass@host:5432/db
 4. Enable HTTPS
 5. Add authentication/rate limiting as needed
 
-## ✨ Next Steps
-
-- Add more sophisticated classification (use a small ML model)
-- Implement streaming support
-- Add failover logic (if one model fails, try another)
-- Create a dashboard for cost analytics
-- Add custom routing rules per user/organization
 
